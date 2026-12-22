@@ -42,5 +42,7 @@
 		"!package.json"
 	],
 	"dependencies": {
+		"@vmware-pscoe/polyglotpkg": "file:../../../.m2/repository/com/vmware/pscoe/iac/polyglotpkg/4.26.0/polyglotpkg-4.26.0.tgz",
+		"@vmware-pscoe/vropkg": "file:../../../.m2/repository/com/vmware/pscoe/iac/vropkg/4.26.0/vropkg-4.26.0.tgz"
 	}
 }

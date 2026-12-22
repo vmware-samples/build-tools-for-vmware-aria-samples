@@ -20,9 +20,10 @@
 	"devDependencies": {
 		"@types/node": "^22.10.1",
 		"run-script-os": "^1.1.6",
-		"ts-node": "^10.9.2",
 		"typescript": "^5.7.2"
 	},
 	"dependencies": {
+		"@vmware-pscoe/polyglotpkg": "file:../../../.m2/repository/com/vmware/pscoe/iac/polyglotpkg/4.26.0/polyglotpkg-4.26.0.tgz",
+		"@vmware-pscoe/vropkg": "file:../../../.m2/repository/com/vmware/pscoe/iac/vropkg/4.26.0/vropkg-4.26.0.tgz"
 	}
 }
